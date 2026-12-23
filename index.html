@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f3eb" />
+    <meta
+      name="description"
+      content="Run AI engineering workflows with Revolte. Give agents a task, verify the result, and keep the final decision with your team."
+    />
+    <link rel="icon" href="/revolte.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/style.css" />
+    <title>Revolte — AI workflows for engineering teams</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+      <div class="shell header-inner">
+        <a class="brand" href="#top" aria-label="Revolte home"
+          ><img src="/revolte.svg" width="29" height="29" alt="" />revolte<span
+            >.</span
+          ></a
+        >
+        <nav aria-label="Main navigation">
+          <a href="#platform">Platform</a>
+          <a href="#workflows">Workflows</a>
+          <a href="https://revolte.ai/pricing">Pricing</a>
+        </nav>
+        <a
+          class="button button-small button-dark"
+          href="https://docs.revolte.ai/overview"
+          >Read the docs <span aria-hidden="true">↗</span></a
+        >
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero shell" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="signal" aria-hidden="true"></span> AI FOR THE SOFTWARE
+            LIFECYCLE
+          </p>
+          <h1 id="hero-title">Put your backlog <em>to work.</em></h1>
+          <p class="hero-description">
+            Revolte gives engineering teams AI workflows for planning, building,
+            and testing software. Agents do the work. Your team reviews the
+            evidence and decides what ships.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-accent" href="#workflows"
+              >Explore workflows <span aria-hidden="true">↘</span></a
+            >
+            <a class="text-link" href="#platform"
+              >How it works <span aria-hidden="true">→</span></a
+            >
+          </div>
+        </div>
+        <section
+          class="workbench"
+          id="workflows"
+          aria-labelledby="workbench-title"
+        >
+          <div class="editor">
+            <header class="editor-header">
+              <span class="window-dots" aria-hidden="true"
+                ><i></i><i></i><i></i
+              ></span>
+              <h2 id="workbench-title">Workflow Studio</h2>
+              <span class="sample-badge">EXAMPLE</span>
+            </header>
+            <div class="editor-content">
+              <p class="studio-label" id="example-label" hidden>
+                SELECT A WORKFLOW
+              </p>
+              <div
+                class="workflow-options"
+                role="group"
+                aria-labelledby="example-label"
+                hidden
+              >
+                <button
+                  type="button"
+                  data-workflow="feature"
+                  aria-pressed="true"
+                  aria-controls="workflow-model"
+                >
+                  Build a feature
+                </button>
+                <button
+                  type="button"
+                  data-workflow="tests"
+                  aria-pressed="false"
+                  aria-controls="workflow-model"
+                >
+                  Fix flaky tests
+                </button>
+                <button
+                  type="button"
+                  data-workflow="upgrade"
+                  aria-pressed="false"
+                  aria-controls="workflow-model"
+                >
+                  Upgrade a service
+                </button>
+              </div>
+              <ol
+                class="workflow-steps"
+                id="workflow-model"
+                aria-label="Illustrative workflow steps"
+                hidden
+              ></ol>
+              <noscript
+                ><p>
+                  Example: An agent picks up a ticket, builds the change, and
+                  tests it. A named reviewer approves the resulting pull
+                  request.
+                </p></noscript
+              >
+              <p class="sr-only" id="workflow-status" role="status"></p>
+            </div>
+            <footer class="editor-footer">
+              <span><i aria-hidden="true"></i> NO LIVE RUN</span
+              ><span>01 / WORKFLOW STUDIO</span>
+            </footer>
+          </div>
+        </section>
+      </section>
+      <section class="stack-strip" aria-label="Supported integrations">
+        <div class="shell stack-inner">
+          <p class="eyebrow">WORKS WITH YOUR STACK</p>
+          <ul class="stack-items">
+            <li>GitHub</li>
+            <li>Jira</li>
+            <li>Figma</li>
+            <li>MCP</li>
+          </ul>
+          <a class="text-link" href="https://revolte.ai/platform"
+            >See the platform <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section>
+      <section
+        class="platform shell"
+        id="platform"
+        aria-labelledby="platform-title"
+      >
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">
+              <span class="signal" aria-hidden="true"></span> THE PLATFORM
+            </p>
+            <h2 id="platform-title">From ticket to sign-off.</h2>
+          </div>
+          <p>
+            Decide what starts a workflow, what agents can access, and who
+            approves the result.
+          </p>
+        </div>
+        <div class="platform-grid">
+          <article class="feature">
+            <div class="feature-meta">
+              <span>01 / DEFINE</span
+              ><span class="feature-icon" aria-hidden="true">↳</span>
+            </div>
+            <h3>Define the workflow</h3>
+            <p>
+              Choose what starts the work, what checks it needs to pass, and
+              when it should stop.
+            </p>
+          </article>
+          <article class="feature">
+            <div class="feature-meta">
+              <span>02 / EXECUTE</span
+              ><span class="feature-icon" aria-hidden="true">⌘</span>
+            </div>
+            <h3>Run in a sandbox</h3>
+            <p>
+              Give agents the repository context and permissions they need for
+              each run.
+            </p>
+          </article>
+          <article class="feature">
+            <div class="feature-meta">
+              <span>03 / APPROVE</span
+              ><span class="feature-icon" aria-hidden="true">◇</span>
+            </div>
+            <h3>Review the evidence</h3>
+            <p>
+              Check the changes and test results before your team signs off on
+              the pull request.
+            </p>
+          </article>
+        </div>
+        <div class="next-step">
+          <div>
+            <p class="eyebrow">GET STARTED</p>
+            <h2>Start with one workflow.</h2>
+          </div>
+          <a class="button button-dark" href="https://docs.revolte.ai/overview"
+            >Read the docs <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <a class="brand" href="#top" aria-label="Revolte home"
+          ><img src="/revolte.svg" width="25" height="25" alt="" />revolte<span
+            >.</span
+          ></a
+        >
+        <p>AI workflows for engineering teams.</p>
+        <nav aria-label="Footer navigation">
+          <a href="https://revolte.ai/platform">Platform</a
+          ><a href="https://docs.revolte.ai/overview">Docs</a
+          ><a href="https://revolte.ai/pricing">Pricing</a>
+        </nav>
+      </div>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

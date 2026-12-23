@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "port": 4173,
+  "install": [
+    {
+      "name": "Install locked npm dependencies",
+      "check": "test -x node_modules/.bin/vite && cmp -s package-lock.json node_modules/.revolte-package-lock.json",
+      "run": "npm ci && cp package-lock.json node_modules/.revolte-package-lock.json"
+    }
+  ],
+  "build": [
+    {
+      "name": "Build the website",
+      "run": "npm run build -- --outDir .preview-dist"
+    }
+  ],
+  "start": "./node_modules/.bin/vite preview --host 0.0.0.0 --port $PORT --strictPort --outDir .preview-dist"
+}
